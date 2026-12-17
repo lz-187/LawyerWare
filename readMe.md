@@ -15,6 +15,10 @@ activité professionnelle.
 - **Génération de documents juridiques** : création automatisée
   de documents à partir de données renseignées dans des formulaires.
 
+## Test du logiciel
+Aller dans src/main/java/com
+Run le Main.java
+
 ## État du projet
 
 > Projet en cours de développement.
